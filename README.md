@@ -2,6 +2,8 @@
 
 A Node.js site for learning to write Chinese characters: stroke-order animations, trace/copy/recall practice, quizzes and handwriting recognition for ~9,500 characters.
 
+**Try it:** https://moxue-six.vercel.app
+
 ## Getting started
 
 ```bash
