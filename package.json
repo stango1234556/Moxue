@@ -1,0 +1,23 @@
+{
+  "name": "moxue-calligraphy",
+  "version": "1.0.0",
+  "description": "墨学 Mòxué: learn to write Chinese characters, with stroke-order animations, radicals and guided practice.",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "format": "prettier --write .",
+    "build:dictionary": "node scripts/build-dictionary.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "hanzi-writer-data": "^2.0.1"
+  },
+  "devDependencies": {
+    "prettier": "^3.3.3"
+  }
+}
